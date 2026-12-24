@@ -1,0 +1,346 @@
+{
+  "schema": 1,
+  "title": "PLAZ AI Engineering Academy",
+  "baseline": "Curriculum V1.0 + Amendment 001",
+  "updated": "2026-12-24",
+  "objective": "Junior Applied AI Engineer readiness",
+  "target": "December 2028",
+  "longTerm": "AI Forward Deployed Engineer",
+  "current": {
+    "quarter": "Q1",
+    "domain": "D02",
+    "status": "In progress · Foundations",
+    "studyMinutes": null,
+    "creditedMinutes": 0,
+    "completedSessions": 0,
+    "passedGates": 0,
+    "acceptedCapstones": 0,
+    "mobile": {
+      "correct": 47,
+      "scored": 56,
+      "attempted": 61,
+      "topicsCovered": 10,
+      "topicsPlanned": 11
+    },
+    "competency": "Unassessed — independent coding evidence pending",
+    "next": "Resume the Python while-loop diagnostic. Verify the current environment read-only, then independently write and execute small Python exercises.",
+    "evidence": "Mobile knowledge checks only; no verified focused minutes, independent code execution, tests, or quarterly gate completion. Provisional summary pending Master Brain reconciliation."
+  },
+  "capacity": {
+    "planned": 1692,
+    "reserve": 180,
+    "technical": 1341,
+    "assessment": 282,
+    "electives": 69,
+    "weekly": 18,
+    "sessionHours": 3
+  },
+  "domains": [
+    {
+      "id": "D01",
+      "name": "Computer Science",
+      "subjects": "Representation, memory, CPU, OS/processes, files, networking HTTP/DNS/TCP basics; Big O, recursion, arrays/lists, stacks, queues, hash maps, trees, graphs, search/sort",
+      "exit": "Implement and explain common data structures and solve unfamiliar junior problems; L3 core, L2 systems theory"
+    },
+    {
+      "id": "D02",
+      "name": "Programming",
+      "subjects": "Python types, control flow, functions, collections, files/pathlib, JSON, exceptions, modules, environments, typing, classes, iterators, generators, packaging, async, profiling; JS/TS basics; Rust ownership, borrowing, Result and simple CLI",
+      "exit": "Write tested Python programs without generated solutions; L3–4 Python, L2 JS/TS, L1–2 Rust elective"
+    },
+    {
+      "id": "D03",
+      "name": "Software Engineering",
+      "subjects": "Terminal/Linux, Git branches/commits/diffs, merge/conflicts, dependency locking, clean code, refactoring, SOLID where useful, unit/integration tests, fixtures, debugging, linting",
+      "exit": "Diagnose a failing test and deliver a reviewed change; L3"
+    },
+    {
+      "id": "D04",
+      "name": "Mathematics for AI",
+      "subjects": "Vectors/matrices/dot products, probability/conditional probability, distributions, descriptive statistics, sampling, uncertainty, derivatives, gradients, loss and optimization",
+      "exit": "Calculate and explain model metrics and gradients on toy examples; L2–3"
+    },
+    {
+      "id": "D05",
+      "name": "Full-Stack Development",
+      "subjects": "HTML/CSS/accessibility, JS/TS, React basics, FastAPI, REST/JSON, schemas, SQL-backed CRUD, auth, validation, errors, deployment",
+      "exit": "Build a responsive UI backed by a tested API and relational DB; L3 backend, L2 frontend"
+    },
+    {
+      "id": "D06",
+      "name": "Data Engineering",
+      "subjects": "SQL joins/grouping, schemas/indexes, NumPy, pandas, ingestion, CSV/JSON/Parquet concepts, ETL, validation, missingness, provenance, data quality",
+      "exit": "Reproducible pipeline with data validation and documented schema; L3"
+    },
+    {
+      "id": "D07",
+      "name": "Machine Learning",
+      "subjects": "One-week introductory ML challenge (part of this domain); baseline models, regression/classification, clustering, feature engineering, train/validation/test split, leakage, cross-validation, metrics, imbalanced data, reproducibility, experiment tracking",
+      "exit": "Compare baseline and trained models on held-out data, explain tradeoffs; L3 applied basics"
+    },
+    {
+      "id": "D08",
+      "name": "Deep Learning",
+      "subjects": "Tensors, PyTorch, neural networks, backpropagation, optimization, regularization, training/validation, attention, transformers, computer vision basics, inference",
+      "exit": "Train and evaluate a small model, explain training loop/attention; L2–3"
+    },
+    {
+      "id": "D09",
+      "name": "Generative AI Engineering",
+      "subjects": "Tokenization, LLM APIs, model selection, structured outputs, embeddings, vector search, RAG/chunking/retrieval, prompt/context engineering, tool calls, bounded agents, MCP concepts, fine-tuning concepts, Hugging Face/open-weight models, quantization/local inference; 100-day GenAI learning plan topics mapped here and D08/D10/D11",
+      "exit": "Build and explain a grounded, tested LLM workflow and bounded tool use; L3 core, L1–2 advanced"
+    },
+    {
+      "id": "D10",
+      "name": "AI Evaluation & Reliability",
+      "subjects": "Gold datasets, retrieval metrics, groundedness, hallucinations, failure cases, repeatable evals, regression checks, latency/cost, logs/traces, human review",
+      "exit": "Reproducible evaluation suite with measurable acceptance thresholds and error analysis; L3"
+    },
+    {
+      "id": "D11",
+      "name": "Infrastructure, DevOps & MLOps",
+      "subjects": "Linux/shell, Docker, configuration, CI, cloud fundamentals, model serving, artifact/version management, monitoring, rollback, GPU concepts, local inference",
+      "exit": "Run containerized service and demonstrate deployment/rollback locally or approved free environment; L3 local, L2 cloud"
+    },
+    {
+      "id": "D12",
+      "name": "Cybersecurity & Responsible AI",
+      "subjects": "Secrets, auth/authz, least privilege, validation, OWASP concepts, dependency risks, privacy, data licensing, injection threats, tool permissions, safe logs, responsible AI",
+      "exit": "Threat model, negative tests and no exposed secrets; L3 practical boundaries"
+    },
+    {
+      "id": "D13",
+      "name": "System Architecture",
+      "subjects": "Modular design, interface contracts, patterns, caching/queues, asynchronous processing, failure handling, scalability, distributed systems concepts",
+      "exit": "Explain architecture, tradeoffs and failure modes; L2–3"
+    },
+    {
+      "id": "D14",
+      "name": "Robotics & Embedded Systems",
+      "subjects": "Electronics/safety, sensors, actuators, microcontroller concepts, control loops, ROS concepts, simulation, physical AI",
+      "exit": "Simulated sensor/control exercise with safe failure behavior; L1–2 elective; no purchase assumed"
+    },
+    {
+      "id": "D15",
+      "name": "Professional Engineering & Portfolio",
+      "subjects": "Technical writing, research literacy, reading docs/papers, reproducible experiments, issues, PRs/reviews, collaboration, licensing, code evidence, three capstones; portfolio site only after gate",
+      "exit": "Reproduce projects from README, explain code and tradeoffs; L3"
+    },
+    {
+      "id": "D16",
+      "name": "Career & Interview Preparation",
+      "subjects": "Junior job requirement comparison, Python coding, data/AI concepts, junior system design, project walkthroughs, behavioral communication, resume/GitHub",
+      "exit": "Mock interviews with evidence and remediation; apply when ready, not necessarily only Dec 2028"
+    }
+  ],
+  "quarters": [
+    {
+      "id": "Q1",
+      "name": "Python & engineering foundations",
+      "dates": "Dec 2026–Mar 2027",
+      "hours": 216,
+      "technical": 180,
+      "assessment": 36,
+      "elective": 0,
+      "focus": "Python syntax/control flow → functions/collections → files/JSON/errors → modules/tests → practical CLI; Terminal, Git and basic DSA.",
+      "gate": "Independent tested Python CLI; Git/testing foundations."
+    },
+    {
+      "id": "Q2",
+      "name": "Backend engineering",
+      "dates": "Mar–Jun 2027",
+      "hours": 216,
+      "technical": 174,
+      "assessment": 36,
+      "elective": 6,
+      "focus": "HTTP/REST; FastAPI; database schema, SQL, validation, pagination, authentication; integration tests; networking/security.",
+      "gate": "Tested REST API, SQL/auth and backend gate."
+    },
+    {
+      "id": "Q3",
+      "name": "Full-stack & data engineering",
+      "dates": "Jun–Sep 2027",
+      "hours": 216,
+      "technical": 171,
+      "assessment": 36,
+      "elective": 9,
+      "focus": "HTML/CSS/accessibility; JS/React basics; API integration; NumPy/pandas and ingestion; linear algebra and statistics; 3-hour post-Q2 FDE bridge.",
+      "gate": "Capstone 01: reproducible full-stack support system."
+    },
+    {
+      "id": "Q4",
+      "name": "Applied machine learning",
+      "dates": "Sep–Dec 2027",
+      "hours": 216,
+      "technical": 168,
+      "assessment": 36,
+      "elective": 12,
+      "focus": "Clean data; supervised baselines; regression, classification, metrics, leakage, cross-validation, clustering, reproducible experiments.",
+      "gate": "Classical ML pipeline, held-out evaluation; Capstone 02 design."
+    },
+    {
+      "id": "Q5",
+      "name": "Deep learning & model engineering",
+      "dates": "Dec 2027–Mar 2028",
+      "hours": 216,
+      "technical": 168,
+      "assessment": 36,
+      "elective": 12,
+      "focus": "Tensors, PyTorch, training loops, optimization, gradients, regularization, attention, transformers; reproducible inference.",
+      "gate": "Small neural network exercise; Capstone 02 accepted on reproducible ML evidence."
+    },
+    {
+      "id": "Q6",
+      "name": "Generative AI engineering",
+      "dates": "Mar–Jun 2028",
+      "hours": 216,
+      "technical": 168,
+      "assessment": 36,
+      "elective": 12,
+      "focus": "LLM APIs, tokenization, structured outputs, embeddings, retrieval/RAG, evaluation, bounded tool calls and agents.",
+      "gate": "Evaluated RAG and bounded tools; Capstone 03 prototype."
+    },
+    {
+      "id": "Q7",
+      "name": "Production AI & MLOps",
+      "dates": "Jun–Sep 2028",
+      "hours": 198,
+      "technical": 156,
+      "assessment": 33,
+      "elective": 9,
+      "focus": "Containers, CI, artifact/version management, model serving, observability, safety, monitoring and rollback; volunteer acceptance trial and independent handoff.",
+      "gate": "Capstone 03 accepted after evaluation, deployment and user acceptance."
+    },
+    {
+      "id": "Q8",
+      "name": "Professional readiness",
+      "dates": "Sep–Dec 2028",
+      "hours": 198,
+      "technical": 156,
+      "assessment": 33,
+      "elective": 9,
+      "focus": "Remediation, practical exams, capstone reproduction and walkthroughs; mock interviews, coding, junior system design, applications.",
+      "gate": "Junior Applied AI Engineer readiness assessment. Portfolio locked until three accepted capstones and separate authorization."
+    }
+  ],
+  "capstones": [
+    {
+      "id": "C01",
+      "quarter": "Q3",
+      "name": "Full-stack support management system",
+      "summary": "Fictional issue management workflow with accessible UI, tested backend and relational database.",
+      "acceptance": [
+        "CRUD, role boundaries, validation, relational schema and accessible UI",
+        "Meaningful automated and integration tests, including failure cases",
+        "Reproducible local deployment, architecture documentation and independent live modification",
+        "Safe fictional/licensed data and secrets handling"
+      ],
+      "status": "Planned"
+    },
+    {
+      "id": "C02",
+      "quarter": "Q5",
+      "name": "Applied ML issue classifier",
+      "summary": "Reproducible issue-category or other meaningful prediction pipeline.",
+      "acceptance": [
+        "Versioned data and provenance, leakage-safe split, baseline comparison",
+        "Reproducible training, error analysis and meaningful metrics",
+        "Inference API, monitoring plan and independent explanation",
+        "Neural network experiment only if justified"
+      ],
+      "status": "Planned"
+    },
+    {
+      "id": "C03",
+      "quarter": "Q7",
+      "name": "Grounded AI knowledge assistant",
+      "summary": "Fictional or licensed knowledge assistant with citations, abstention and bounded tools.",
+      "acceptance": [
+        "Grounded retrieval and answer evaluation; injection and tool safety tests",
+        "Logs, latency/cost, monitoring, reproducible local or approved deployment and rollback",
+        "Volunteer support-lead trial with agreed observable criteria; document feedback and a concrete problem",
+        "Fix and test a trial-discovered issue; written setup and operation instructions; verify independent volunteer run, document limitations/retests",
+        "Independent live modification and explanation"
+      ],
+      "status": "Planned"
+    }
+  ],
+  "bridge": {
+    "name": "Post-Q2 FDE bridge",
+    "when": "Q3 · 3 hours from existing exploration budget",
+    "requirements": [
+      "Pass Q2 backend gate and verify existing API before adding AI.",
+      "Use fictional tickets and a human-approved or corrected category suggestion; request human help when appropriate.",
+      "Independently write and run three tests: correct suggestion, incorrect suggestion and human correction, assistance/abstention.",
+      "Use deterministic test doubles where appropriate. Select AI tools and model at module time."
+    ],
+    "status": "Locked · Q2 gate pending"
+  },
+  "history": [
+    {
+      "date": "2026-12-07",
+      "title": "Academic baseline established",
+      "detail": "16 domains, 8 quarters, 3 capstones; competency unassessed."
+    },
+    {
+      "date": "2026-12-12",
+      "title": "FDE amendment and pre-launch accepted",
+      "detail": "Post-Q2 bridge and Capstone 03 user acceptance added; no learning credit."
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Foundations checkpoint",
+      "detail": "Mobile recall practice in progress; independent execution and focused time not verified. No gate credit."
+    }
+  ],
+  "governance": {
+    "assessment": "Passing requires ≥80/100, every essential outcome, no critical security/data-loss flaw, and no generated independent solution.",
+    "rubric": [
+      [
+        "Correctness",
+        40
+      ],
+      [
+        "Independent debugging",
+        20
+      ],
+      [
+        "Conceptual explanation",
+        20
+      ],
+      [
+        "Testing and reproducibility",
+        15
+      ],
+      [
+        "Safety and maintainability",
+        5
+      ]
+    ],
+    "levels": [
+      [
+        "L0",
+        "Unfamiliar"
+      ],
+      [
+        "L1",
+        "Explain"
+      ],
+      [
+        "L2",
+        "Implement with guidance"
+      ],
+      [
+        "L3",
+        "Implement/debug independently with documentation"
+      ],
+      [
+        "L4",
+        "Transfer, test and justify tradeoffs"
+      ]
+    ],
+    "workflow": "Teach → demonstrate → independent attempt → review → test → explain → assess → advance.",
+    "schedule": "Mon–Sat, 3 hours daily. Sunday protected rest; one historical launch exception only.",
+    "reporting": "Manual public summary updates following Master Brain reconciliation. No cross-chat synchronization; no private journals, credentials, code evidence or company/client assets in this repository."
+  }
+}
